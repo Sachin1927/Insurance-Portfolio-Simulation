@@ -1,0 +1,22 @@
+# Python Virtual Environment
+venv/
+env/
+
+# Python Cache Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated Data & Database Files 
+# (Ignored to prevent GitHub Desktop 100MB file size errors)
+data/*.csv
+database/*.db
+
+# IDE / Editor Folders
+.vscode/
+.idea/
+
+# OS Hidden Files
+Thumbs.db
+.DS_Store
