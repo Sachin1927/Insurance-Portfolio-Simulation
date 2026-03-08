@@ -33,7 +33,7 @@ The project is structured to industry standards for reproducibility and separati
 │   └── 04_monitoring_dashboard.py # Automated EDA and reporting
 ├── requirements.txt            # Python dependencies
 └── README.md                   # Project documentation
-
+```
 ## 💡 Key Business Insights
 By querying the generated 1,000,000-row database, three primary risk factors were identified:
 
@@ -44,22 +44,22 @@ By querying the generated 1,000,000-row database, three primary risk factors wer
 ## 🚀 How to Run the Pipeline
 
 **1. Clone the repository and install dependencies:**
-```bash
+
 git clone [https://github.com/Sachin1927/insurance-portfolio-simulation.git](https://github.com/Sachin1927/insurance-portfolio-simulation.git)
 cd insurance-portfolio-simulation
 pip install -r requirements.txt
 
-## 2. Execute the ETL Pipeline:
+**2. Execute the ETL Pipeline:**
 
-** # Generate 1M records using Polars**
+ **Generate 1M records using Polars**
 python src/01_data_simulation.py
 
-** # Load data into SQLite schema**
+ **Load data into SQLite schema**
 python src/02_database_loader.py
 
-## 3. Run Analytics & Generate Dashboards:
-** # Calculate financial KPIs and Loss Ratios**
+**3. Run Analytics & Generate Dashboards:**
+ **Calculate financial KPIs and Loss Ratios**
 python src/03_analytical_engine.py
 
-** # Generate visual EDA reports**
+ **Generate visual EDA reports**
 python src/04_monitoring_dashboard.py
